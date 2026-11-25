@@ -66,3 +66,56 @@
         align-items: start;
     }
 }
+
+/* Medium: image beside the address and description */
+
+@media screen and (min-width: 641px) {
+    .discover-card {
+        grid-template-areas:
+            "title title"
+            "photo address"
+            "photo description"
+            "button button";
+        grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+        align-items: start;
+    }
+}
+
+/* Large: two cards across, with a different internal layout */
+
+@media screen and (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .discover-card {
+        grid-template-areas:
+            "photo title"
+            "photo address"
+            "description description"
+            "button button";
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+}
+
+/* Image effect on larger screens with a mouse */
+
+@media screen and (min-width: 641px) and (hover: hover) {
+    .discover-card img {
+        transition: transform 250ms ease;
+    }
+
+    .discover-card img:hover {
+        transform: scale(1.05);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .discover-card img {
+        transition: none;
+    }
+
+    .discover-card img:hover {
+        transform: none;
+    }
+}

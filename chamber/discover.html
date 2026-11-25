@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover places of interest in Port Harcourt, Rivers State. Explore local attractions, cultural venues, shopping, and recreation.">
+    <meta name="author" content="Duabo Bobmanuel">
+
+    <meta property="og:title" content="Discover | Port Harcourt Chamber of Commerce">
+    <meta property="og:description"
+        content="Explore places of interest and discover what Port Harcourt offers visitors and the local business community.">
+    <meta property="og:image" content="https://bobmanuel-duabo.github.io/wdd231/chamber/images/social-preview.jpg">
+    <meta property="og:url" content="https://bobmanuel-duabo.github.io/wdd231/chamber/discover.html">
+    <meta property="og:type" content="website">
+
+    <title>Discover | Port Harcourt Chamber of Commerce</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/discover.js" type="module"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">PH</span>
+                <span>
+                    Port Harcourt
+                    <span class="brand-subtitle">Chamber of Commerce</span>
+                </span>
+            </a>
+
+            <button id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-nav">
+                ☰
+            </button>
+
+            <nav id="primary-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="directory.html">Directory</a>
+                <a href="join.html">Join</a>
+                <a href="discover.html" aria-current="page">Discover</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-intro">
+            <p class="eyebrow">Explore the Garden City</p>
+            <h1>Discover Port Harcourt</h1>
+            <p>
+                Explore places for culture, shopping, recreation,
+                and community life in Port Harcourt, Rivers State, Nigeria.
+            </p>
+        </div>
+
+        <aside class="visit-message" aria-labelledby="visit-heading">
+            <h2 id="visit-heading">Welcome to Port Harcourt</h2>
+            <p id="visit-message"></p>
+        </aside>
+
+        <section aria-labelledby="places-heading">
+            <h2 id="places-heading">Places of Interest</h2>
+            <p id="discover-status" role="status">
+                Loading places of interest...
+            </p>
+            <div id="discover-cards" class="discover-grid"></div>
+        </section>
+
+        <dialog id="place-dialog" aria-labelledby="place-dialog-title">
+            <h2 id="place-dialog-title"></h2>
+            <p id="place-dialog-description"></p>
+            <p>
+                <a id="place-map-link">View location on Google Maps</a>
+            </p>
+            <button id="close-place-dialog" type="button" class="close-dialog">
+                Close
+            </button>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <p><strong>Port Harcourt Chamber of Commerce</strong></p>
+                <p>Port Harcourt, Rivers State, Nigeria</p>
+                <p>
+                    <a href="mailto:info@phchamber.example">
+                        info@phchamber.example
+                    </a>
+                </p>
+                <p>Student project — sample chamber contact information.</p>
+            </div>
+
+            <div>
+                <p>WDD 231 Class Project</p>
+                <p>Duabo Bobmanuel</p>
+                <p>
+                    &copy; <span id="currentyear"></span>
+                    Port Harcourt Chamber of Commerce
+                </p>
+                <p id="lastModified"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
