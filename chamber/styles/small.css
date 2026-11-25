@@ -412,3 +412,177 @@ header :focus-visible {
     align-items: center;
     text-align: center;
 }
+
+/* Membership application */
+
+.join-layout {
+    display: grid;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.application-panel,
+.membership-card {
+    padding: 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--white);
+}
+
+.application-panel,
+.membership-options {
+    min-width: 0;
+}
+
+.application-panel h2,
+.membership-options h2 {
+    margin-top: 0;
+    color: var(--navy);
+}
+
+.join-form {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.join-form label {
+    display: grid;
+    gap: 0.4rem;
+    font-weight: 700;
+}
+
+.join-form input:not([type="hidden"]),
+.join-form select,
+.join-form textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0.75rem;
+    border: 1px solid #607080;
+    border-radius: 5px;
+    background: var(--white);
+    color: var(--text);
+    font: inherit;
+}
+
+.join-form textarea {
+    resize: vertical;
+}
+
+.field-help {
+    margin: -0.75rem 0 0;
+    font-size: 0.9rem;
+}
+
+.join-form .submit-button {
+    border: 0;
+    background: var(--green);
+    color: var(--white);
+    font-weight: 700;
+    white-space: normal;
+    cursor: pointer;
+}
+
+.membership-card {
+    margin-top: 1rem;
+    text-align: center;
+    border-top: 5px solid var(--green);
+    animation: membership-appear 650ms ease-out both;
+}
+
+.membership-card:nth-of-type(2) {
+    animation-delay: 100ms;
+}
+
+.membership-card:nth-of-type(3) {
+    animation-delay: 200ms;
+}
+
+.membership-card:nth-of-type(4) {
+    animation-delay: 300ms;
+}
+
+.membership-card h3 {
+    margin-top: 0;
+    color: var(--navy);
+}
+
+.membership-card a {
+    display: inline-block;
+    padding: 0.65rem;
+    font-weight: 700;
+}
+
+@keyframes membership-appear {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Membership benefit modals */
+
+dialog {
+    width: min(90%, 520px);
+    max-height: 85vh;
+    padding: 1.5rem;
+    overflow-y: auto;
+    border: 2px solid var(--green);
+    border-radius: 10px;
+    background: var(--white);
+    color: var(--text);
+}
+
+dialog h2 {
+    margin-top: 0;
+    color: var(--navy);
+}
+
+dialog::backdrop {
+    background: rgb(0 0 0 / 65%);
+}
+
+.close-dialog {
+    min-height: 44px;
+    padding: 0.65rem 1.25rem;
+    border: 0;
+    border-radius: 5px;
+    background: var(--green);
+    color: var(--white);
+    font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .membership-card {
+        animation: none;
+    }
+}
+
+.application-summary {
+    max-width: 700px;
+    margin-block: 1.5rem;
+    padding: 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--white);
+    overflow-wrap: anywhere;
+}
+
+.application-summary h2 {
+    margin-top: 0;
+    color: var(--navy);
+}
+
+.application-summary dt {
+    margin-top: 1rem;
+    font-weight: 700;
+}
+
+.application-summary dd {
+    margin: 0.25rem 0 0;
+}

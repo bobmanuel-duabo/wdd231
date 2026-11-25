@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Review your membership application details for the Port Harcourt Chamber of Commerce. Thank you for your interest in our business community.">
+    <meta name="author" content="Duabo Bobmanuel">
+
+    <meta property="og:title" content="Thank You | Port Harcourt Chamber of Commerce">
+    <meta property="og:description"
+        content="Thank you for your interest in joining the Port Harcourt Chamber of Commerce. Review your application details.">
+    <meta property="og:image" content="https://bobmanuel-duabo.github.io/wdd231/chamber/images/social-preview.jpg">
+    <meta property="og:url" content="https://bobmanuel-duabo.github.io/wdd231/chamber/thankyou.html">
+    <meta property="og:type" content="website">
+
+    <title>Thank You | Port Harcourt Chamber of Commerce</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/thankyou.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">PH</span>
+                <span>
+                    Port Harcourt
+                    <span class="brand-subtitle">Chamber of Commerce</span>
+                </span>
+            </a>
+
+            <button id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-nav">
+                ☰
+            </button>
+
+            <nav id="primary-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="directory.html">Directory</a>
+                <a href="join.html">Join</a>
+                <a href="discover.html">Discover</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-intro">
+            <p class="eyebrow">Our business community</p>
+            <h1>Thank You</h1>
+
+            <p id="confirmation-message">
+                Thank you for your interest in joining the
+                Port Harcourt Chamber of Commerce.
+            </p>
+        </div>
+
+        <section class="application-summary" aria-labelledby="summary-heading">
+            <h2 id="summary-heading">Your Application Details</h2>
+
+            <dl>
+                <dt>First Name</dt>
+                <dd id="summary-first"></dd>
+
+                <dt>Last Name</dt>
+                <dd id="summary-last"></dd>
+
+                <dt>Email Address</dt>
+                <dd id="summary-email"></dd>
+
+                <dt>Mobile Phone Number</dt>
+                <dd id="summary-phone"></dd>
+
+                <dt>Business or Organization</dt>
+                <dd id="summary-organization"></dd>
+
+                <dt>Form Loaded At</dt>
+                <dd id="summary-timestamp"></dd>
+            </dl>
+
+            <p>
+                This student project displays the details passed
+                from the application form. It does not process
+                a real chamber membership application.
+            </p>
+        </section>
+
+        <noscript>
+            <p>
+                Please enable JavaScript to view your application details.
+            </p>
+        </noscript>
+
+        <p>
+            <a href="index.html">Return to the chamber homepage</a>
+        </p>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <p>
+                    <strong>Port Harcourt Chamber of Commerce</strong>
+                </p>
+                <p>Port Harcourt, Rivers State, Nigeria</p>
+                <p>
+                    <a href="mailto:info@phchamber.example">
+                        info@phchamber.example
+                    </a>
+                </p>
+                <p>
+                    Student project — sample chamber contact information.
+                </p>
+            </div>
+
+            <div>
+                <p>WDD 231 Class Project</p>
+                <p>Duabo Bobmanuel</p>
+                <p>
+                    &copy; <span id="currentyear"></span>
+                    Port Harcourt Chamber of Commerce
+                </p>
+                <p id="lastModified"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

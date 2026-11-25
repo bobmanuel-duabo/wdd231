@@ -59,3 +59,10 @@
         align-items: start;
     }
 }
+
+@media screen and (min-width: 48rem) {
+    .join-layout {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+        align-items: start;
+    }
+}

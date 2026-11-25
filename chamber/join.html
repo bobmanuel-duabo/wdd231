@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Apply to join the Port Harcourt Chamber of Commerce. Explore membership options and connect with the local business community.">
+    <meta name="author" content="Duabo Bobmanuel">
+
+    <meta property="og:title" content="Join the Port Harcourt Chamber of Commerce">
+    <meta property="og:description"
+        content="Explore membership benefits and apply to join our business community in Port Harcourt, Nigeria.">
+    <meta property="og:image" content="https://bobmanuel-duabo.github.io/wdd231/chamber/images/social-preview.jpg">
+    <meta property="og:url" content="https://bobmanuel-duabo.github.io/wdd231/chamber/join.html">
+    <meta property="og:type" content="website">
+
+    <title>Join | Port Harcourt Chamber of Commerce</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/join.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">PH</span>
+                <span>
+                    Port Harcourt
+                    <span class="brand-subtitle">Chamber of Commerce</span>
+                </span>
+            </a>
+
+            <button id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-nav">
+                ☰
+            </button>
+
+            <nav id="primary-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="directory.html">Directory</a>
+                <a href="join.html" aria-current="page">Join</a>
+                <a href="discover.html">Discover</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-intro">
+            <p class="eyebrow">Grow with our business community</p>
+            <h1>Join the Chamber</h1>
+            <p>
+                Explore our membership options and apply below.
+                Fields marked with an asterisk (*) are required.
+            </p>
+        </div>
+
+        <div class="join-layout">
+            <section class="application-panel">
+                <h2>Membership Application</h2>
+
+                <form method="get" action="thankyou.html" class="join-form">
+
+                    <label>
+                        First Name *
+                        <input type="text" name="first" title="Enter your first name" autocomplete="given-name"
+                            required>
+                    </label>
+
+                    <label>
+                        Last Name *
+                        <input type="text" name="last" title="Enter your last name" autocomplete="family-name" required>
+                    </label>
+
+                    <label>
+                        Organizational Title
+                        <input type="text" name="organization-title"
+                            title="Use at least seven letters, spaces, or hyphens" autocomplete="organization-title"
+                            pattern="[A-Za-z \-]{7,}" aria-describedby="title-help">
+                    </label>
+
+                    <p id="title-help" class="field-help">
+                        Optional. If entered, use at least seven
+                        characters: letters, spaces, and hyphens only.
+                    </p>
+
+                    <label>
+                        Email Address *
+                        <input type="email" name="email" title="Enter your email address" autocomplete="email"
+                            placeholder="name@example.com" required>
+                    </label>
+
+                    <label>
+                        Mobile Phone Number *
+                        <input type="tel" name="phone" title="Enter your mobile phone number" autocomplete="tel"
+                            required>
+                    </label>
+
+                    <label>
+                        Business or Organization Name *
+                        <input type="text" name="organization" title="Enter your business or organization name"
+                            autocomplete="organization" required>
+                    </label>
+
+                    <label>
+                        Membership Level *
+                        <select name="membership" title="Choose your membership level" autocomplete="off" required>
+                            <option value="" disabled selected>
+                                Select a membership
+                            </option>
+                            <option value="np">NP Membership — Free</option>
+                            <option value="bronze">Bronze Membership</option>
+                            <option value="silver">Silver Membership</option>
+                            <option value="gold">Gold Membership</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Business or Organization Description
+                        <textarea name="description" title="Describe your business or organization" autocomplete="off"
+                            rows="5"></textarea>
+                    </label>
+
+                    <input type="hidden" name="timestamp" id="timestamp">
+
+                    <input type="submit" value="Submit Membership Application" class="submit-button">
+                </form>
+            </section>
+
+            <section class="membership-options">
+                <h2>Membership Options</h2>
+                <p>Sample annual fees for this student project.</p>
+
+                <article class="membership-card">
+                    <h3>NP Membership</h3>
+                    <p>Free — for nonprofit organizations.</p>
+                    <a href="#np-dialog" data-dialog="np-dialog" aria-haspopup="dialog">View NP benefits</a>
+                </article>
+
+                <article class="membership-card">
+                    <h3>Bronze Membership</h3>
+                    <p>₦25,000 per year</p>
+                    <a href="#bronze-dialog" data-dialog="bronze-dialog" aria-haspopup="dialog">View Bronze benefits</a>
+                </article>
+
+                <article class="membership-card">
+                    <h3>Silver Membership</h3>
+                    <p>₦50,000 per year</p>
+                    <a href="#silver-dialog" data-dialog="silver-dialog" aria-haspopup="dialog">View Silver benefits</a>
+                </article>
+
+                <article class="membership-card">
+                    <h3>Gold Membership</h3>
+                    <p>₦100,000 per year</p>
+                    <a href="#gold-dialog" data-dialog="gold-dialog" aria-haspopup="dialog">View Gold benefits</a>
+                </article>
+            </section>
+        </div>
+
+        <dialog id="np-dialog" aria-labelledby="np-heading">
+            <h2 id="np-heading">NP Membership Benefits</h2>
+            <p>Free membership for nonprofit organizations.</p>
+            <ul>
+                <li>Business directory listing</li>
+                <li>Community networking invitations</li>
+                <li>Monthly chamber newsletter</li>
+            </ul>
+            <button type="button" class="close-dialog">Close</button>
+        </dialog>
+
+        <dialog id="bronze-dialog" aria-labelledby="bronze-heading">
+            <h2 id="bronze-heading">Bronze Membership Benefits</h2>
+            <p>₦25,000 annually.</p>
+            <ul>
+                <li>Business directory listing and newsletter</li>
+                <li>Business networking invitations</li>
+                <li>Access to member training sessions</li>
+                <li>10% discount on chamber events</li>
+            </ul>
+            <button type="button" class="close-dialog">Close</button>
+        </dialog>
+
+        <dialog id="silver-dialog" aria-labelledby="silver-heading">
+            <h2 id="silver-heading">Silver Membership Benefits</h2>
+            <p>₦50,000 annually. Includes all Bronze benefits.</p>
+            <ul>
+                <li>Eligibility for homepage spotlights</li>
+                <li>Quarterly business promotion opportunities</li>
+                <li>20% discount on chamber events</li>
+            </ul>
+            <button type="button" class="close-dialog">Close</button>
+        </dialog>
+
+        <dialog id="gold-dialog" aria-labelledby="gold-heading">
+            <h2 id="gold-heading">Gold Membership Benefits</h2>
+            <p>₦100,000 annually. Includes all Silver benefits.</p>
+            <ul>
+                <li>Additional featured advertising opportunities</li>
+                <li>Invitations to leadership networking events</li>
+                <li>Priority event sponsorship opportunities</li>
+                <li>30% discount on chamber events</li>
+            </ul>
+            <button type="button" class="close-dialog">Close</button>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <p><strong>Port Harcourt Chamber of Commerce</strong></p>
+                <p>Port Harcourt, Rivers State, Nigeria</p>
+                <p>
+                    <a href="mailto:info@phchamber.example">
+                        info@phchamber.example
+                    </a>
+                </p>
+                <p>Student project — sample chamber contact information.</p>
+            </div>
+
+            <div>
+                <p>WDD 231 Class Project</p>
+                <p>Duabo Bobmanuel</p>
+                <p>
+                    &copy; <span id="currentyear"></span>
+                    Port Harcourt Chamber of Commerce
+                </p>
+                <p id="lastModified"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
