@@ -12,7 +12,7 @@
 
 body {
     margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Roboto", Arial, Helvetica, sans-serif;
     line-height: 1.65;
     color: var(--navy);
     background: var(--light);
@@ -81,7 +81,7 @@ img {
 }
 
 [hidden] {
-    display: none !important;
+    display: none;
 }
 
 .container,
@@ -629,3 +629,15 @@ dialog::backdrop {
     border-radius: 12px;
     aspect-ratio: 1 / 1;
 }
+
+/* Audit visibility fixes */
+[hidden],
+#primary-nav[hidden],
+.menu-button[hidden] {
+    display: none;
+}
+
+.founder-photo {
+    aspect-ratio: 1 / 1;
+}
+/* End audit visibility fixes */
