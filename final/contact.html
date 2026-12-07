@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tell Duabo Hub about your website goals using our project inquiry form.">
+    <meta name="author" content="Duabo Bobmanuel">
+
+    <meta property="og:title" content="Contact | Duabo Hub">
+    <meta property="og:description" content="Start a conversation about website design, development, or maintenance.">
+    <meta property="og:image" content="https://bobmanuel-duabo.github.io/wdd231/final/images/wireframe-desktop.jpg">
+    <meta property="og:url" content="https://bobmanuel-duabo.github.io/wdd231/final/contact.html">
+    <meta property="og:type" content="website">
+
+    <title>Contact and Project Inquiry | Duabo Hub</title>
+
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23142d4e'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='32' font-weight='bold' fill='%23f6cc60'%3ED%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Duabo Hub home">
+                <span class="brand-mark" aria-hidden="true">D</span>
+                <span>
+                    Duabo Hub
+                    <span class="brand-subtitle">Tech Solutions</span>
+                </span>
+            </a>
+
+            <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Open navigation menu" hidden>
+                <span aria-hidden="true">☰</span>
+            </button>
+
+            <nav id="primary-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="page-intro" aria-labelledby="page-title">
+            <p class="eyebrow">Start with your idea</p>
+            <h1 id="page-title">Let’s discuss your project.</h1>
+            <p class="lead">
+                Tell us who your website will serve and what you want
+                visitors to do.
+            </p>
+        </section>
+
+        <div class="contact-layout section">
+            <section class="card" aria-labelledby="form-title">
+                <h2 id="form-title">Project Inquiry</h2>
+                <p>Fields marked with * are required.</p>
+
+                <p id="form-note">
+                    This coursework form displays your entries on a
+                    confirmation page. It does not send an email or store
+                    an inquiry on a server. Please use sample information
+                    when testing.
+                </p>
+
+                <form class="inquiry-form" action="thankyou.html" method="get" aria-describedby="form-note">
+
+                    <label>
+                        Full name *
+                        <input type="text" name="name" autocomplete="name" title="Enter your full name" maxlength="100"
+                            required>
+                    </label>
+
+                    <label>
+                        Email address *
+                        <input type="email" name="email" autocomplete="email" title="Enter your email address"
+                            placeholder="name@example.com" maxlength="150" required>
+                    </label>
+
+                    <label>
+                        Phone number
+                        <input type="tel" name="phone" autocomplete="tel" title="Enter your phone number"
+                            maxlength="30">
+                    </label>
+
+                    <label>
+                        Business or organization
+                        <input type="text" name="organization" autocomplete="organization"
+                            title="Enter your business or organization name" maxlength="150">
+                    </label>
+
+                    <label>
+                        Service interest *
+                        <select name="service" title="Choose the service you are interested in" required>
+                            <option value="" selected disabled>
+                                Select a service category
+                            </option>
+                            <option value="design">Website Design</option>
+                            <option value="development">Web Development</option>
+                            <option value="maintenance">
+                                Website Maintenance
+                            </option>
+                            <option value="guidance">
+                                Help Choosing a Service
+                            </option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Project details *
+                        <textarea name="message" rows="6" minlength="20" maxlength="2000"
+                            title="Describe your project using at least 20 characters" aria-describedby="message-help"
+                            required></textarea>
+                    </label>
+                    <p id="message-help" class="field-help">
+                        Use 20–2,000 characters. Describe your audience,
+                        goals, and any features you need.
+                    </p>
+
+                    <button class="button" type="submit">
+                        Review My Inquiry
+                    </button>
+                </form>
+            </section>
+
+            <aside class="card contact-guide" aria-labelledby="guide-title">
+                <p class="eyebrow">Prepare for the conversation</p>
+                <h2 id="guide-title">What should you include?</h2>
+
+                <ul>
+                    <li>Your business or project purpose.</li>
+                    <li>The people you want to reach.</li>
+                    <li>The pages or features you need.</li>
+                    <li>Any existing website you want to improve.</li>
+                </ul>
+
+                <h3>Not sure where to begin?</h3>
+                <p>
+                    Explore our service descriptions and save the options
+                    that interest you.
+                </p>
+                <a class="button button-outline" href="services.html">
+                    Browse Services
+                </a>
+
+                <h3>Our approach</h3>
+                <p>
+                    Discuss your needs, plan the content and features,
+                    then build and review the website.
+                </p>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <p><strong>Duabo Hub – Tech Solutions</strong></p>
+                <p>&copy; <span id="currentyear"></span> Duabo Bobmanuel</p>
+                <p>WDD 231 Individual Website Project</p>
+            </div>
+            <nav aria-label="Footer navigation">
+                <a href="contact.html">Contact</a>
+                <a href="attributions.html">Attributions</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>

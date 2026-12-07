@@ -1,0 +1,212 @@
+[
+    {
+        "id": "business-design",
+        "name": "Business Website Design",
+        "category": "design",
+        "description": "Plan a clear website that introduces your business and its services.",
+        "audience": "Small businesses",
+        "deliverable": "Page layouts and a visual style guide",
+        "details": "We organize your business information into clear sections and plan consistent typography, colors, and navigation.",
+        "features": [
+            "Homepage layout",
+            "Service page layout",
+            "Mobile layout planning"
+        ]
+    },
+    {
+        "id": "portfolio-design",
+        "name": "Portfolio Website Design",
+        "category": "design",
+        "description": "Present your skills, selected projects, and experience in one place.",
+        "audience": "Freelancers and creatives",
+        "deliverable": "Portfolio page designs",
+        "details": "A portfolio layout helps visitors understand your work and find a clear way to contact you.",
+        "features": [
+            "Project gallery planning",
+            "About section layout",
+            "Contact section layout"
+        ]
+    },
+    {
+        "id": "landing-design",
+        "name": "Landing Page Design",
+        "category": "design",
+        "description": "Design a focused page for a specific service, product, or event.",
+        "audience": "Entrepreneurs and event organizers",
+        "deliverable": "A single-page design",
+        "details": "The design prioritizes a clear introduction, relevant information, and a prominent next action.",
+        "features": [
+            "Headline and introduction",
+            "Benefit sections",
+            "Call-to-action placement"
+        ]
+    },
+    {
+        "id": "redesign-plan",
+        "name": "Website Redesign Plan",
+        "category": "design",
+        "description": "Review an existing website and plan improvements to its structure.",
+        "audience": "Owners of existing websites",
+        "deliverable": "A redesign outline and revised layouts",
+        "details": "We identify confusing navigation, inconsistent presentation, and content gaps before planning revised page layouts.",
+        "features": [
+            "Existing page review",
+            "Navigation recommendations",
+            "Revised page wireframes"
+        ]
+    },
+    {
+        "id": "form-design",
+        "name": "Form Experience Design",
+        "category": "design",
+        "description": "Plan readable forms with clear labels and a logical field order.",
+        "audience": "Businesses collecting inquiries",
+        "deliverable": "Form layouts and interaction notes",
+        "details": "The plan considers keyboard use, required fields, helpful instructions, and understandable confirmation messages.",
+        "features": [
+            "Field organization",
+            "Label and instruction planning",
+            "Confirmation layout"
+        ]
+    },
+    {
+        "id": "responsive-build",
+        "name": "Responsive Website Build",
+        "category": "development",
+        "description": "Build pages that adapt to mobile phones, tablets, and desktop screens.",
+        "audience": "Individuals and small businesses",
+        "deliverable": "Responsive HTML, CSS, and JavaScript pages",
+        "details": "Pages are developed from an agreed plan and reviewed at different viewport widths.",
+        "features": [
+            "Responsive navigation",
+            "Flexible page layouts",
+            "Keyboard interaction review"
+        ]
+    },
+    {
+        "id": "portfolio-build",
+        "name": "Portfolio Development",
+        "category": "development",
+        "description": "Build a portfolio with project information and contact links.",
+        "audience": "Students and independent professionals",
+        "deliverable": "A working portfolio website",
+        "details": "Your project descriptions, skills, and background are organized into a responsive portfolio.",
+        "features": [
+            "Project cards",
+            "Skills and biography sections",
+            "Contact links"
+        ]
+    },
+    {
+        "id": "catalog-build",
+        "name": "Service Catalog Development",
+        "category": "development",
+        "description": "Display a collection of services with search and category filters.",
+        "audience": "Service-based businesses",
+        "deliverable": "A dynamic service catalog",
+        "details": "A structured data file supplies service information that visitors can search and filter.",
+        "features": [
+            "JSON data loading",
+            "Search and filtering",
+            "Service detail dialogs"
+        ]
+    },
+    {
+        "id": "inquiry-form",
+        "name": "Inquiry Form Development",
+        "category": "development",
+        "description": "Build an inquiry form with browser validation and a confirmation page.",
+        "audience": "Businesses planning an inquiry workflow",
+        "deliverable": "A front-end form and confirmation page",
+        "details": "The front-end form checks input and displays a confirmation. Email delivery or server storage requires separately scoped backend integration.",
+        "features": [
+            "Labeled input fields",
+            "Browser validation",
+            "Submitted detail display"
+        ]
+    },
+    {
+        "id": "interactive-features",
+        "name": "Interactive Website Features",
+        "category": "development",
+        "description": "Add useful browser interactions to an existing static website.",
+        "audience": "Owners of static websites",
+        "deliverable": "Agreed JavaScript interface features",
+        "details": "Features are chosen around visitor needs and can include accessible dialogs, filtering, and saved preferences.",
+        "features": [
+            "Modal dialogs",
+            "Content filtering",
+            "Saved browser preferences"
+        ]
+    },
+    {
+        "id": "content-updates",
+        "name": "Website Content Updates",
+        "category": "maintenance",
+        "description": "Refresh text, service descriptions, and other supplied website content.",
+        "audience": "Businesses with changing information",
+        "deliverable": "Updated website content",
+        "details": "Supplied content is added to the agreed pages and checked for formatting consistency.",
+        "features": [
+            "Text replacements",
+            "Service information updates",
+            "Formatting review"
+        ]
+    },
+    {
+        "id": "link-review",
+        "name": "Link and Navigation Review",
+        "category": "maintenance",
+        "description": "Check navigation and identify links that no longer work.",
+        "audience": "Owners maintaining an established site",
+        "deliverable": "A link review and agreed corrections",
+        "details": "Internal navigation and external links are reviewed so visitors can reach the intended information.",
+        "features": [
+            "Internal link checks",
+            "External link review",
+            "Navigation consistency checks"
+        ]
+    },
+    {
+        "id": "performance-review",
+        "name": "Page Performance Review",
+        "category": "maintenance",
+        "description": "Review loading behavior and identify practical opportunities for improvement.",
+        "audience": "Website owners concerned about loading speed",
+        "deliverable": "Performance findings and recommendations",
+        "details": "The review considers image sizes, page transfers, and browser performance reports. Results vary by device and connection.",
+        "features": [
+            "Image size review",
+            "Page transfer checks",
+            "Performance report interpretation"
+        ]
+    },
+    {
+        "id": "accessibility-review",
+        "name": "Accessibility Review",
+        "category": "maintenance",
+        "description": "Review common barriers affecting keyboard use and content readability.",
+        "audience": "Owners improving website usability",
+        "deliverable": "Accessibility findings and agreed fixes",
+        "details": "The review combines automated checks with keyboard testing. It identifies common issues and does not constitute accessibility certification.",
+        "features": [
+            "Keyboard navigation checks",
+            "Label and heading review",
+            "Color contrast checks"
+        ]
+    },
+    {
+        "id": "image-optimization",
+        "name": "Website Image Optimization",
+        "category": "maintenance",
+        "description": "Prepare appropriately sized images for efficient website delivery.",
+        "audience": "Websites with large image files",
+        "deliverable": "Optimized images and updated image markup",
+        "details": "Images are resized and compressed for their intended use while preserving suitable visual quality.",
+        "features": [
+            "Image resizing",
+            "Web-friendly format conversion",
+            "Offscreen image lazy loading"
+        ]
+    }
+]

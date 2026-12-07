@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review the project inquiry details entered on the Duabo Hub contact form.">
+    <meta name="author" content="Duabo Bobmanuel">
+    <meta name="robots" content="noindex">
+
+    <meta property="og:title" content="Inquiry Review | Duabo Hub">
+    <meta property="og:description" content="Review your Duabo Hub project inquiry details.">
+    <meta property="og:image" content="https://bobmanuel-duabo.github.io/wdd231/final/images/wireframe-desktop.jpg">
+    <meta property="og:url" content="https://bobmanuel-duabo.github.io/wdd231/final/thankyou.html">
+    <meta property="og:type" content="website">
+
+    <title>Thank You and Inquiry Review | Duabo Hub</title>
+
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23142d4e'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='32' font-weight='bold' fill='%23f6cc60'%3ED%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/thankyou.js"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Duabo Hub home">
+                <span class="brand-mark" aria-hidden="true">D</span>
+                <span>
+                    Duabo Hub
+                    <span class="brand-subtitle">Tech Solutions</span>
+                </span>
+            </a>
+
+            <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Open navigation menu" hidden>
+                <span aria-hidden="true">☰</span>
+            </button>
+
+            <nav id="primary-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="page-intro">
+            <p class="eyebrow">Your next step</p>
+            <h1 id="confirmation-title">Inquiry Review</h1>
+            <p id="confirmation-message" class="lead">
+                Loading your form details…
+            </p>
+        </section>
+
+        <div class="two-column section">
+            <section class="card" aria-labelledby="details-title">
+                <h2 id="details-title">Your Inquiry Details</h2>
+                <dl id="inquiry-details" class="inquiry-details"></dl>
+
+                <noscript>
+                    <p>Enable JavaScript to display your form details.</p>
+                </noscript>
+            </section>
+
+            <aside class="card" aria-labelledby="next-title">
+                <h2 id="next-title">What happens next?</h2>
+                <p>
+                    This student project demonstrates form validation and
+                    confirmation. Your inquiry has not been emailed or
+                    saved on a server.
+                </p>
+                <p>
+                    You can return to the contact form to prepare another
+                    inquiry or continue exploring our services.
+                </p>
+
+                <div class="button-group">
+                    <a class="button" href="contact.html">Return to Contact</a>
+                    <a class="button button-outline" href="services.html">
+                        Explore Services
+                    </a>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <p><strong>Duabo Hub – Tech Solutions</strong></p>
+                <p>&copy; <span id="currentyear"></span> Duabo Bobmanuel</p>
+                <p>WDD 231 Individual Website Project</p>
+            </div>
+            <nav aria-label="Footer navigation">
+                <a href="contact.html" aria-current="location">Contact</a>
+                <a href="attributions.html">Attributions</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>

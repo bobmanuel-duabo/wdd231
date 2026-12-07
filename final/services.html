@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore 15 Duabo Hub website services. Filter by category, view service details, and save services for your project.">
+    <meta name="author" content="Duabo Bobmanuel">
+
+    <meta property="og:title" content="Website Services | Duabo Hub">
+    <meta property="og:description"
+        content="Explore website design, development, and maintenance services for your next project.">
+    <meta property="og:image" content="https://bobmanuel-duabo.github.io/wdd231/final/images/wireframe-desktop.jpg">
+    <meta property="og:url" content="https://bobmanuel-duabo.github.io/wdd231/final/services.html">
+    <meta property="og:type" content="website">
+
+    <title>Website Services | Duabo Hub</title>
+
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23142d4e'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='32' font-weight='bold' fill='%23f6cc60'%3ED%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/services.js"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Duabo Hub home">
+                <span class="brand-mark" aria-hidden="true">D</span>
+                <span>
+                    Duabo Hub
+                    <span class="brand-subtitle">Tech Solutions</span>
+                </span>
+            </a>
+
+            <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Open navigation menu" hidden>
+                <span aria-hidden="true">☰</span>
+            </button>
+
+            <nav id="primary-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="services.html" aria-current="page">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="page-intro" aria-labelledby="page-title">
+            <p class="eyebrow">Find your next step</p>
+            <h1 id="page-title">Explore our services.</h1>
+            <p class="lead">
+                Browse design, development, and maintenance options.
+                Save the services that interest you, then start a conversation
+                about your project.
+            </p>
+            <p>
+                Each service is scoped after discussing your needs.
+                Request a quote for pricing and delivery estimates.
+            </p>
+        </section>
+
+        <section aria-labelledby="browse-title" class="section">
+            <h2 id="browse-title">Find a service</h2>
+
+            <form id="filter-form" class="filter-panel" role="search">
+                <label for="service-search">
+                    Search services
+                    <input id="service-search" name="search" type="search" placeholder="Try portfolio or maintenance">
+                </label>
+
+                <label for="category-filter">
+                    Category
+                    <select id="category-filter" name="category">
+                        <option value="all">All categories</option>
+                        <option value="design">Design</option>
+                        <option value="development">Development</option>
+                        <option value="maintenance">Maintenance</option>
+                    </select>
+                </label>
+
+                <label class="checkbox-label" for="saved-filter">
+                    <input id="saved-filter" name="saved" type="checkbox">
+                    Show saved services only
+                </label>
+
+                <button class="button button-outline" type="reset">
+                    Reset Filters
+                </button>
+            </form>
+
+            <p id="service-status" role="status" aria-live="polite">
+                Loading services…
+            </p>
+            <p id="save-status" role="status" aria-live="polite"></p>
+
+            <button id="retry-button" class="button" type="button" hidden>
+                Retry Loading Services
+            </button>
+
+            <noscript>
+                <p>
+                    Enable JavaScript to browse the service collection.
+                    You can also visit our contact page to discuss a project.
+                </p>
+            </noscript>
+
+            <div id="services-grid" class="services-grid"></div>
+        </section>
+
+        <section class="inquiry-banner" aria-labelledby="inquiry-title">
+            <div>
+                <h2 id="inquiry-title">Need help choosing?</h2>
+                <p>Describe your goals and we can discuss a suitable approach.</p>
+            </div>
+            <a class="button button-gold" href="contact.html">
+                Start an Inquiry
+            </a>
+        </section>
+
+        <dialog id="service-dialog" aria-labelledby="dialog-title">
+            <div class="dialog-header">
+                <h2 id="dialog-title">Service details</h2>
+                <button id="close-dialog" class="button button-outline" type="button" autofocus>
+                    Close
+                </button>
+            </div>
+            <div id="dialog-content"></div>
+            <a class="button" href="contact.html">Discuss This Service</a>
+        </dialog>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <p><strong>Duabo Hub – Tech Solutions</strong></p>
+                <p>&copy; <span id="currentyear"></span> Duabo Bobmanuel</p>
+                <p>WDD 231 Individual Website Project</p>
+            </div>
+            <nav aria-label="Footer navigation">
+                <a href="contact.html">Contact</a>
+                <a href="attributions.html">Attributions</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>

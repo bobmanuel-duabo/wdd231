@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore Duabo Hub website design, development, and maintenance services for individuals and small businesses.">
+    <meta name="author" content="Duabo Bobmanuel">
+
+    <meta property="og:title" content="Duabo Hub | Tech Solutions">
+    <meta property="og:description"
+        content="Build your online presence with website design, development, and maintenance services.">
+    <meta property="og:image" content="https://bobmanuel-duabo.github.io/wdd231/final/images/wireframe-desktop.jpg">
+    <meta property="og:url" content="https://bobmanuel-duabo.github.io/wdd231/final/">
+    <meta property="og:type" content="website">
+
+    <title>Duabo Hub | Website Design and Development</title>
+
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23142d4e'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='32' font-weight='bold' fill='%23f6cc60'%3ED%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Duabo Hub home">
+                <span class="brand-mark" aria-hidden="true">D</span>
+                <span>
+                    Duabo Hub
+                    <span class="brand-subtitle">Tech Solutions</span>
+                </span>
+            </a>
+
+            <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Open navigation menu" hidden>
+                <span aria-hidden="true">☰</span>
+            </button>
+
+            <nav id="primary-nav" aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://www.loom.com/share/2b3c44774d7b4533af348d1d82595b57">
+                    Project Video
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="hero" aria-labelledby="hero-title">
+            <div>
+                <p class="eyebrow">Practical websites. Clear communication.</p>
+                <h1 id="hero-title">Build your online presence.</h1>
+                <p class="lead">
+                    Give your business a place to introduce its services,
+                    connect with customers, and share what makes it valuable.
+                </p>
+                <div class="button-group">
+                    <a class="button" href="services.html">Explore Services</a>
+                    <a class="button button-outline" href="contact.html">
+                        Discuss Your Project
+                    </a>
+                </div>
+            </div>
+
+            <aside class="support-panel" aria-labelledby="support-title">
+                <span class="panel-symbol" aria-hidden="true">&lt;/&gt;</span>
+                <h2 id="support-title">Website support for your next step</h2>
+                <p>
+                    From a first business website to improvements on an
+                    existing site, start with a conversation about your goals.
+                </p>
+                <ul class="check-list">
+                    <li>Layouts that adapt to phones and larger screens</li>
+                    <li>Clear content and straightforward navigation</li>
+                    <li>Support for maintaining your website</li>
+                </ul>
+            </aside>
+        </section>
+
+        <section class="section" aria-labelledby="services-title">
+            <div class="section-heading">
+                <p class="eyebrow">What we do</p>
+                <h2 id="services-title">Services built around your goals</h2>
+                <p>
+                    Explore the main ways Duabo Hub can support your
+                    online presence.
+                </p>
+            </div>
+
+            <div class="three-column">
+                <article class="card">
+                    <span class="service-icon" aria-hidden="true">01</span>
+                    <h3>Website Design</h3>
+                    <p>
+                        Plan clear page layouts, consistent colors, and
+                        readable content that introduce your business.
+                    </p>
+                    <a href="services.html?category=design">
+                        Explore design services
+                    </a>
+                </article>
+
+                <article class="card">
+                    <span class="service-icon" aria-hidden="true">02</span>
+                    <h3>Web Development</h3>
+                    <p>
+                        Turn your website plan into responsive pages with
+                        useful forms and interactive features.
+                    </p>
+                    <a href="services.html?category=development">
+                        Explore development services
+                    </a>
+                </article>
+
+                <article class="card">
+                    <span class="service-icon" aria-hidden="true">03</span>
+                    <h3>Website Maintenance</h3>
+                    <p>
+                        Keep information current, review broken links,
+                        and improve the experience of using your website.
+                    </p>
+                    <a href="services.html?category=maintenance">
+                        Explore maintenance services
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <div class="two-column section">
+            <section class="card" aria-labelledby="about-title">
+                <p class="eyebrow">Meet the founder</p>
+                <h2 id="about-title">About Duabo Hub</h2>
+                <p>
+                    <img class="founder-photo" src="images/duabo-portrait.png"
+                        alt="Duabo Bobmanuel, founder of Duabo Hub" width="420" height="420" loading="lazy"
+                        decoding="async">
+                    I am Duabo Bobmanuel, founder of Duabo Hub – Tech Solutions.
+                    I am developing my software engineering skills with a
+                    focus on accessible, responsive websites.
+                </p>
+                <p>
+                    My approach begins with understanding what visitors need
+                    and organizing information so they can take the next step.
+                </p>
+            </section>
+
+            <section class="card" aria-labelledby="process-title">
+                <p class="eyebrow">How we work</p>
+                <h2 id="process-title">Discuss. Plan. Build.</h2>
+                <ol class="process-list">
+                    <li>
+                        <strong>Discuss</strong>
+                        Share your audience, goals, and website needs.
+                    </li>
+                    <li>
+                        <strong>Plan</strong>
+                        Agree on the pages, content, and features.
+                    </li>
+                    <li>
+                        <strong>Build</strong>
+                        Develop, review, and test the website.
+                    </li>
+                </ol>
+            </section>
+        </div>
+
+        <section class="inquiry-banner" aria-labelledby="inquiry-title">
+            <div>
+                <h2 id="inquiry-title">What would you like to build?</h2>
+                <p>
+                    Tell us about your idea and the people your website
+                    will serve.
+                </p>
+            </div>
+            <a class="button button-gold" href="contact.html">
+                Start an Inquiry
+            </a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <p><strong>Duabo Hub – Tech Solutions</strong></p>
+                <p>&copy; <span id="currentyear"></span> Duabo Bobmanuel</p>
+                <p>WDD 231 Individual Website Project</p>
+            </div>
+            <nav aria-label="Footer navigation">
+                <a href="contact.html">Contact</a>
+                <a href="attributions.html">Attributions</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>
