@@ -6,9 +6,6 @@
     --white: #ffffff;
 }
 
-* {
-    box-sizing: border-box;
-}
 
 body {
     margin: 0;
@@ -52,23 +49,12 @@ a:hover {
     text-decoration-thickness: 3px;
 }
 
-button,
-input,
-select,
-textarea {
-    font: inherit;
-}
 
 button,
 .button {
     cursor: pointer;
 }
 
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-}
 
 :focus-visible {
     outline: 3px solid var(--green);
@@ -622,13 +608,6 @@ dialog::backdrop {
     }
 }
 
-.founder-photo {
-    width: min(100%, 280px);
-    height: auto;
-    margin: 0 auto 1.25rem;
-    border-radius: 12px;
-    aspect-ratio: 1 / 1;
-}
 
 /* Audit visibility fixes */
 [hidden],
@@ -637,7 +616,12 @@ dialog::backdrop {
     display: none;
 }
 
-.founder-photo {
-    aspect-ratio: 1 / 1;
-}
 /* End audit visibility fixes */
+
+.founder-photo {
+    width: min(100%, 280px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto 1.25rem;
+    border-radius: 12px;
+}
